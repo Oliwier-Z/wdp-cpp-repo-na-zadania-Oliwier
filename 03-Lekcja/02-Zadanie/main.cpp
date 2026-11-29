@@ -31,6 +31,11 @@ int main() {
         std::cout << "ILORAZ: " << a / b << '\n';
         break;
     case '%':
+        if (b == 0) {
+            std::cerr << "Nie można dzielić przez 0\n";
+            break;
+        }
+        
         std::cout << "MODULO: " << a % b << '\n';
         break;
     }
